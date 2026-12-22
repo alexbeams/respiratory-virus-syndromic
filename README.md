@@ -1,4 +1,4 @@
-# Codes for the manuscript: Estimating respiratory virus parameters from syndromic data: Using mathematical models to correct biases
+# Code for the manuscript: Estimating respiratory virus parameters from syndromic data: Using mathematical models to correct biases
 
 The files in this repository reproduce benchmarking results (Figure 2 of the main text) and the two-virus simulation results from the Supplementary material. It also includes code to generate Figure 3 of the main text and the rest of the supplementary plots, but it is necessary to acquire data from BioMérieux to generate results (we cannot post the data publicly). Reasonable requests for access must be made to BioMérieux (ML-SyndromicTrendsDataRequest@biomerieux.com). We have included the codes to run the analysis for the version of the dataset they provided to us.
 
